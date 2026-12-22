@@ -150,8 +150,8 @@ caption{caption-side:bottom;text-align:left;font-size:.78rem;color:var(--muted);
 .calc h3{font-size:1.2rem;font-weight:800;margin:0 0 4px !important}
 .calc p{font-size:.88rem;color:var(--muted);margin-bottom:14px !important}
 .calc-row{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-bottom:14px}
-.calc label{display:flex;flex-direction:column;gap:4px;font-size:.8rem;font-weight:700}
-.calc select,.calc input{font:inherit;font-size:1rem;padding:10px 12px;border:1px solid #aaa;border-radius:8px;background:#fff}
+.calc label{min-width:0;display:flex;flex-direction:column;gap:4px;font-size:.8rem;font-weight:700}
+.calc select,.calc input{min-width:0;width:100%;font:inherit;font-size:1rem;padding:10px 12px;border:1px solid #aaa;border-radius:8px;background:#fff}
 .calc-out{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
 .calc-out div{background:var(--bg);border-radius:10px;padding:12px 14px}
 .calc-out span{display:block;font-size:.76rem;color:var(--muted)}
@@ -251,6 +251,12 @@ caption{caption-side:bottom;text-align:left;font-size:.78rem;color:var(--muted);
   .calc-row,.calc-out{grid-template-columns:1fr}
   .mobile-cta{display:block;position:fixed;left:10px;right:10px;bottom:10px;z-index:60}
   .mobile-cta a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:100px;background:var(--buy);border:1px solid var(--buy-b);color:var(--ink);text-decoration:none;font-weight:800;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+}
+
+@media (max-width:430px){
+  .promo{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 12px}
+  .promo span+span::before{content:none}
+  main,.site-footer{overflow-wrap:anywhere}
 }
 :root{--ink:#1d1d1f;--navy:#1d1d1f;--navy2:#1d1d1f;--red:#6e6e73;--deal:#1d1d1f;--buy:#1d1d1f;--buy-h:#000000;--buy-b:#1d1d1f;--link:#0066cc;--green:#6e6e73;--bg:#f5f5f7;--line:#d2d2d7;--muted:#6e6e73}/* skaerme.dk - designlag oven på engine/site.css. Rolig, kurateret, Apple-inspireret. */
 :root{--ink:#1d1d1f;--muted:#6e6e73;--line:#d2d2d7;--bg:#f5f5f7;--link:#0066cc;--blue:#0071e3;--blue-h:#0077ed}
@@ -541,7 +547,7 @@ h1,h2,h3{-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
   <nav class="crumbs" aria-label="Brødkrumme"><a href="/">Forside</a> / <span>Om siden</span></nav>
   <p class="eyebrow">Om siden</p>
   <h1>Om siden</h1>
-  <p class="meta">Opdateret 1. december 2026 · Priser tjekket 15. december 2026</p>
+  <p class="meta">Opdateret 1. december 2026 · Priser tjekket 22. december 2026</p>
   
   
   <div class="rail"><p class="rail-h">Nævnt i guiden</p><div class="pgrid"><a class="pcard" href="https://deskcph.dk/products/kuycon-g27p?utm_source=skaerme.dk&amp;utm_medium=referral&amp;utm_campaign=seo-da&amp;utm_content=artikel-raekke&amp;utm_term=om"><img src="/img/kuycon-g27p-400.webp" width="400" height="400" alt="Kuycon G27P 27 tommer 5K-skærm" loading="lazy" decoding="async"><span class="pname">Kuycon G27P</span><span class="pline">27 tommer 5K, 600 nits, 75 Hz, højdejusterbar fod</span><span class="pprice"><b>9.995 kr.</b></span><span class="pship">Gratis fragt i Danmark</span><span class="buy">Se prisen</span></a><a class="pcard" href="https://deskcph.dk/products/kuycon-g27x-se?utm_source=skaerme.dk&amp;utm_medium=referral&amp;utm_campaign=seo-da&amp;utm_content=artikel-raekke&amp;utm_term=om"><img src="/img/kuycon-g27x-se-400.webp" width="400" height="400" alt="Kuycon G27X SE 27 tommer 5K-skærm" loading="lazy" decoding="async"><span class="pname">Kuycon G27X SE</span><span class="pline">27 tommer 5K, 218 PPI, fod med vip og fjernbetjening</span><span class="pprice"><b>7.995 kr.</b></span><span class="pship">Gratis fragt i Danmark</span><span class="buy">Se prisen</span></a><a class="pcard" href="https://deskcph.dk/products/kuycon-p27z?utm_source=skaerme.dk&amp;utm_medium=referral&amp;utm_campaign=seo-da&amp;utm_content=artikel-raekke&amp;utm_term=om"><img src="/img/kuycon-p27z-400.webp" width="400" height="400" alt="Kuycon P27Z 27 tommer 5K 180 Hz-skærm" loading="lazy" decoding="async"><span class="pname">Kuycon P27Z</span><span class="pline">27 tommer 5K op til 180 Hz, HDR600</span><span class="pprice"><b>11.995 kr.</b></span><span class="pship">Gratis fragt i Danmark</span><span class="buy">Se prisen</span></a></div></div>
@@ -555,7 +561,7 @@ h1,h2,h3{-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
       <div><b>skaerme.dk</b><p>Sammenligninger af skærme til Mac med danske priser. skaerme.dk drives af Desk Copenhagen, der sælger Kuycon-skærmene på siden.</p></div>
       <nav><a href="/#vinderne">Vinderne</a><a href="/5k-skaerm">5K sammenlignet</a><a href="/billigste-5k-skaerm-mac">5K-priser</a><a href="/6k-skaerm">6K sammenlignet</a><a href="/studio-display-alternativ">Studio Display</a><a href="/guides">Guides</a><a href="/om">Om siden</a><a href="/kontakt">Kontakt</a><a href="/privatliv">Privatliv</a></nav>
     </div>
-    <p class="footer-copy">© 2026 skaerme.dk. Priser inkl. moms, tjekket 15. december 2026. Apple, Studio Display, Mac og andre nævnte mærker tilhører deres respektive ejere.</p>
+    <p class="footer-copy">© 2026 skaerme.dk. Priser inkl. moms, tjekket 22. december 2026. Apple, Studio Display, Mac og andre nævnte mærker tilhører deres respektive ejere.</p>
   </div>
 </footer>
 <div class="mobile-cta"><a href="https://deskcph.dk/products/kuycon-g27p?utm_source=skaerme.dk&amp;utm_medium=referral&amp;utm_campaign=seo-da&amp;utm_content=mobil-knap&amp;utm_term=om">Se Kuycon G27P →</a></div>
